@@ -6,4 +6,4 @@ spring:
 smartgn:
   iam-url: http://iam:8080
   installation-url: http://installation:8081
-  billing-url: http://billing:8083
+  payments-url: http://payments:8083

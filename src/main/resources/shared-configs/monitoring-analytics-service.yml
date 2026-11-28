@@ -3,4 +3,4 @@ server:
 integration:
   iam-base-url: ${IAM_BASE_URL:http://iam:8080}
   telemetry-grpc-address: ${TELEMETRY_GRPC_ADDRESS:telemetry:9084}
-  billing-grpc-address: ${BILLING_GRPC_ADDRESS:billing:9083}
+  payments-grpc-address: ${PAYMENTS_GRPC_ADDRESS:payments:9083}
